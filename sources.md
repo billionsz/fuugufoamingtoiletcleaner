@@ -30,3 +30,7 @@
 - Routine: pour one pouch into the toilet water, close the lid for about 20 minutes, then flush.
 - Honest findings from multi-week tests: fresh waterline rings clear in one pouch, whereas years-old heavy limescale crust or rust spots can take a few weekly treatments to break down fully.
 - Direct USA pricing: 2-Bag Starter Pack $17.95, 8-Bag Most Popular Pack $49.95 ($6.24/bag, free US shipping), 12-Bag Best Value Pack $64.95 ($5.41/bag, free US shipping), with a 60-day money-back guarantee.
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Official/public review source: https://fuugu.com/ and https://www.trustpilot.com/review/fuugu.com
